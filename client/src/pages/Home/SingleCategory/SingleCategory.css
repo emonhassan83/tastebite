@@ -1,0 +1,9 @@
+.card_title {
+  font-family: "Playfair Display", serif;
+}
+
+@media only screen and (max-width: 576px) {
+  .category-card{
+      margin: 0 auto;
+  }
+}
